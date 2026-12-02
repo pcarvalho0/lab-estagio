@@ -1,3 +1,4 @@
+
 # LAB ESTÁGIO
 
 **Documentação técnica das atividades e projetos desenvolvidos durante o estágio.**
@@ -18,7 +19,7 @@ A documentação está organizada em ciclos de desenvolvimento, permitindo acomp
 | Virtualização | VMware Workstation |
 | Containers | Docker Desktop e Docker Compose |
 | Monitoramento | Zabbix e Grafana |
-| Banco de dados | MariaDB / MySQL |
+| Banco de dados | PostgreSQL, MariaDB / MySQL |
 | Redes | TCP/IP, SSH e conectividade de rede |
 | Linguagens e consultas | SQL, Bash e Python |
 
@@ -51,20 +52,24 @@ Implementação de um ambiente de monitoramento integrado, permitindo acompanhar
 
 ### Ciclo 2 — Git, Docker e SQL
 
-**Escopo:** Semana 10.
-
+**Escopo:** Semanas 10 e 11.
 
 | Semana | Atividade | Documentação |
 |:---:|---|---|
 | 10 | Instalação do Docker Desktop, criação de containers e preparação da migração do Zabbix para Docker | [Acessar](ciclo-2/semana-10-docker-zabbix.md) |
+| 11 | Configuração do PostgreSQL com Docker Compose, conexão pelo DBeaver e persistência de dados utilizando Docker Volumes | [Acessar](ciclo-2/semana-11-postgresql/README.md) |
 
 **Objetivo do ciclo**
 
-Aplicar conceitos de containerização para estruturar ambientes de serviços, compreender o funcionamento de imagens, containers, volumes, redes e Docker Compose, além de reproduzir a infraestrutura de monitoramento Zabbix em containers, preservando os dados e configurações da instalação original.
+Aplicar conceitos de containerização para estruturar ambientes de serviços, compreender o funcionamento de imagens, containers, volumes, redes e Docker Compose, além de reproduzir serviços em containers e trabalhar com bancos de dados relacionais.
 
 **Resultado da Semana 10**
 
 Instalação e preparação do Docker Desktop com WSL 2, execução de containers de teste, configuração inicial do ambiente Docker Compose e preparação da migração do Zabbix Server, Frontend e banco MySQL a partir da instalação existente no Ubuntu Server.
+
+**Resultado da Semana 11**
+
+Configuração de um ambiente PostgreSQL 16 utilizando Docker Compose, com acesso externo pelo DBeaver. Implementação de volume persistente para armazenamento dos dados e realização de testes que comprovaram a preservação das informações após a remoção e recriação do container.
 
 ---
 

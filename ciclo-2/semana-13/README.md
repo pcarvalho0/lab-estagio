@@ -82,17 +82,6 @@ Problema: o Apache não estava encaminhando corretamente o cabeçalho Authorizat
 
 Solução: foi adicionada a diretiva `SetEnvIfNoCase` no arquivo `apache2.conf`, permitindo o encaminhamento do token. Após reiniciar o Apache, a autenticação funcionou.
 
-**3. Erro de interpretação do JSON**
-
-Problema: a requisição inicial enviada pelo PowerShell apresentava erro de formatação JSON.
-
-Solução: a requisição foi reconstruída utilizando `ConvertTo-Json` e `Invoke-RestMethod`.
-
-**4. Erro de indentação no código Python**
-
-Problema: parte do processamento estava fora do laço responsável por percorrer os hosts, fazendo com que apenas um deles fosse exibido.
-
-Solução: a indentação foi corrigida, permitindo processar todos os hosts individualmente.
 
 ## Resultado final
 
